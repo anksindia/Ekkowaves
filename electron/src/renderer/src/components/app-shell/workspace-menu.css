@@ -1,0 +1,12 @@
+/* Navigation icons share one quiet colour: muted at rest, full text colour on
+   hover, and the action blue only on the page you are on. One accent keeps the
+   sidebar readable; per-item hues and hover animations were visual noise. */
+.workspace-nav-item .workspace-nav-icon {
+  color: var(--sidebar-muted-foreground);
+}
+.workspace-nav-item:is(:hover, :focus-visible) .workspace-nav-icon {
+  color: var(--sidebar-foreground);
+}
+.workspace-nav-item:is([aria-current='page'], [data-active='true']) .workspace-nav-icon {
+  color: var(--primary);
+}

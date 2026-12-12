@@ -1,0 +1,29 @@
+{
+  "name": "EkkoWaves-install",
+  "account_id": "312a0af0ff35f6e2d1c77df2925d17dd",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-08-01",
+  "workers_dev": true,
+  "preview_urls": true,
+  "keep_vars": true,
+  "routes": [
+    {
+      "pattern": "EkkoWaves.sh/install*",
+      "zone_name": "EkkoWaves.sh"
+    },
+    {
+      "pattern": "www.EkkoWaves.sh/install*",
+      "zone_name": "EkkoWaves.sh"
+    }
+  ],
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.sh",
+        "**/*.ps1"
+      ],
+      "fallthrough": true
+    }
+  ]
+}

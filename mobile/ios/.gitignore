@@ -1,0 +1,8 @@
+.build/
+.cache/
+.generated/
+EkkoWavesKit/.build/
+EkkoWavesKit/.swiftpm/
+EkkoWaves/EkkoWaves.xcodeproj/
+**/xcuserdata/
+.DS_Store

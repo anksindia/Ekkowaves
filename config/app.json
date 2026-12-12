@@ -1,0 +1,9 @@
+{
+  "productName": "EkkoWaves",
+  "appId": "com.ekkowaves.desktop",
+  "ports": {
+    "backend": 3900,
+    "web": 3901,
+    "electronDev": 3902
+  }
+}
